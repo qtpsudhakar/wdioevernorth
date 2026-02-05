@@ -5,7 +5,8 @@ export const config = {
   // Runner Configuration
   // ====================
   runner: 'local',
-
+  maxInstances: 5,
+  
   // ============
   // Specs
   // ============
