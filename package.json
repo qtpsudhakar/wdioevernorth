@@ -1,0 +1,42 @@
+{
+  "name": "webdriverio-mobile-automation",
+  "version": "1.0.0",
+  "description": "Mobile application automation using WebdriverIO and Appium",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "wdio run wdio.conf.js",
+    "test:android": "wdio run wdio.mobile.conf.js",
+    "test:ios": "wdio run wdio.mobile.conf.js --spec test/specs/mobile/ios/**/*.js",
+    "test:browserstack": "wdio run wdio.browserstack.conf.js",
+    "test:browserstack:mobile": "wdio run wdio.browserstack.mobile.conf.js",
+    "test:browserstack:parallel": "wdio run wdio.browserstack.parallel.conf.js",
+    "test:browserstack:parallel:mobile": "wdio run wdio.browserstack.parallel.mobile.conf.js"
+  },
+  "keywords": [
+    "webdriverio",
+    "appium",
+    "mobile",
+    "automation",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@wdio/allure-reporter": "^8.43.0",
+    "@wdio/appium-service": "^8.46.0",
+    "@wdio/browser-runner": "^9.23.3",
+    "@wdio/cli": "^8.46.0",
+    "@wdio/mocha-framework": "^8.46.0",
+    "@wdio/spec-reporter": "^8.43.0",
+    "appium": "^3.2.0",
+    "appium-uiautomator2-driver": "^6.8.0",
+    "appium-xcuitest-driver": "^10.19.1",
+    "chai": "^6.2.2",
+    "dotenv": "^16.4.5",
+    "webdriverio": "^8.46.0"
+  },
+  "dependencies": {
+    "@wdio/local-runner": "^9.23.3"
+  }
+}
